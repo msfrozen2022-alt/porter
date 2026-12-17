@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F4F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="Porter Hindi Sahayak"
+            android:textColor="#111827"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <!-- Big Color Status Banner (Green = ON, Red = OFF) -->
+        <TextView
+            android:id="@+id/tvServiceStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_status_off"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="BAND HAI (OFF)"
+            android:textColor="#B91C1C"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- Button 0: Voice Help Guide -->
+        <Button
+            android:id="@+id/btnVoiceGuide"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_btn_dark"
+            android:text="KAISE CHALAYEIN? (SUNO)"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Button 1: Turn ON Service -->
+        <Button
+            android:id="@+id/btnEnableService"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_btn_green"
+            android:text="1. CHALU KAREIN (ON)"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Button 2: Test Demo Order -->
+        <Button
+            android:id="@+id/btnTestDemoOrder"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_btn_orange"
+            android:text="2. DEMO ORDER SUNEIN"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Button 3: Offline Hindi Voice Pack -->
+        <Button
+            android:id="@+id/btnInstallHindiVoice"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_btn_blue"
+            android:text="3. HINDI AWAAZ SETTING"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvHelperNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:text="Battery bachat mode ON hai. Sirf Porter order aane par hi awaaz aayegi."
+            android:textColor="#4B5563"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>

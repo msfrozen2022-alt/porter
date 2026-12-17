@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Porter Hindi Sahayak</string>
+    <string name="service_label">Porter Hindi Voice Sahayak</string>
+    <string name="accessibility_service_desc">Porter ke naye order ko Hindi awaaz mein padh kar sunata hai taaki padhne mein aasani ho.</string>
+</resources>
