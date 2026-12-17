@@ -115,10 +115,10 @@ class PorterVoiceAccessibilityService : AccessibilityService(), TextToSpeech.OnI
             if (extractedTexts.isEmpty()) return
 
             val fare = extractedTexts.firstOrNull {
-                it.contains("₹") || it.matches(Regex("(?i).*\brs\.?\s*\d+.*"))
+                it.contains("₹") || it.matches(Regex("""(?i).*\brs\.?\s*\d+.*"""))
             }
             val distance = extractedTexts.firstOrNull {
-                it.matches(Regex("(?i).*\b\d+(\.\d+)?\s*km\b.*"))
+                it.matches(Regex("""(?i).*\b\d+(\.\d+)?\s*km\b.*"""))
             }
 
             if (fare != null && distance != null) {
